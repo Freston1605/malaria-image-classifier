@@ -9,4 +9,4 @@ tensorboard
 torch
 torchvision
 ultralytics
-umap
+umap-learn
