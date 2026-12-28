@@ -1,0 +1,67 @@
+{
+  "version": 0,
+  "files": {
+    "malaria/data.py": [
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 12,
+        "endColumn": 30,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 12,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 19,
+        "endColumn": 45,
+        "lineCount": 1
+      }
+    ],
+    "malaria/yolo/model.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 25,
+        "endColumn": 41,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 31,
+        "endColumn": 58,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-callable",
+        "startColumn": 14,
+        "endColumn": 27,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-callable",
+        "startColumn": 14,
+        "endColumn": 27,
+        "lineCount": 1
+      }
+    ],
+    "malaria/yolo/train.py": [
+      {
+        "rule": "unknown-argument",
+        "startColumn": 8,
+        "endColumn": 53,
+        "lineCount": 1
+      }
+    ],
+    "tests/test_models.py": [
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 22,
+        "endColumn": 65,
+        "lineCount": 1
+      }
+    ]
+  }
+}

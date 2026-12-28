@@ -4,7 +4,7 @@ lightning
 matplotlib
 numpy
 pandas
-scikit_learn
+scikit-learn
 tensorboard
 torch
 torchvision
